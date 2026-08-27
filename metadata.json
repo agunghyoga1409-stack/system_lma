@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Pembelian Material LMA",
+  "description": "Aplikasi pengelolaan dan monitoring pembelian material berbasis Project dan SPK terpusat untuk LMA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
